@@ -6,11 +6,14 @@ I help make AI systems more accurate and useful. I evaluate large language model
 ---
 
 🧠 What I do
+
 AI evaluation: rating and correcting LLM responses, rubric-based scoring, fact-checking, prompt writing, written rationales
 Building with AI: specifying, testing and debugging web apps and automations with AI coding assistants
 Learning & development: designing assessments, training content and technical documentation
 Design: UI, brand and visual design for web and print
+
 🛠️ Projects
+
 Project	What it does	Built with
 Operations management system	Eight-module internal tool for clients, proposals, training, tasks and quarterly reviews, with role-based access	React, TypeScript, Tailwind, Supabase
 Participant portal	Programme portal with date-aware session display for a 136-person training cohort	HTML, CSS, JavaScript, Vercel
@@ -20,6 +23,7 @@ AI voice assistant	Restaurant phone assistant that takes orders and logs them	Va
 AI email classifier	Rule-based and AI-powered email sorting workflows	n8n
 
 🧰 Tools & tech
+
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
 ![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=flat&logo=zapier&logoColor=white)
@@ -34,11 +38,13 @@ AI email classifier	Rule-based and AI-powered email sorting workflows	n8n
 ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe_Creative_Suite-DA1F26?style=flat&logo=adobe&logoColor=white)
 
 🌱 Right now
+
 Working on AI training and evaluation projects
 Completing AI Fluency: Framework & Foundations (Anthropic Academy) and AI Fundamentals (IBM SkillsBuild)
 Building HR assessment tools with AI coding assistants
 
 🎓 Background
+
 HND, Federal University of Technology and Vocational Studies, Yaba (formerly Yaba College of Technology)
 AltSchool Africa, School of Software Engineering (2022 cohort)
 Languages: English, Nigerian Pidgin, Igbo
