@@ -4,6 +4,7 @@ AI Trainer & Evaluator · Builder with AI · Learning & Development Specialist
 Lagos, Nigeria 🇳🇬 · Open to remote work
 I help make AI systems more accurate and useful. I evaluate large language model output for accuracy, reasoning and instruction-following, write rubrics and reference answers, and use AI coding assistants to build practical web tools. My background is 12 years of professional writing, design, and learning and development in consulting.
 ---
+
 🧠 What I do
 AI evaluation: rating and correcting LLM responses, rubric-based scoring, fact-checking, prompt writing, written rationales
 Building with AI: specifying, testing and debugging web apps and automations with AI coding assistants
@@ -17,6 +18,7 @@ Facility booking app	Shared room-booking calendar that prevents double bookings	
 Document generators	Browser-based certificate and post-training report builders with live preview and PDF export	HTML, CSS, JavaScript
 AI voice assistant	Restaurant phone assistant that takes orders and logs them	Vapi, n8n, Google Sheets
 AI email classifier	Rule-based and AI-powered email sorting workflows	n8n
+
 🧰 Tools & tech
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
@@ -30,10 +32,12 @@ AI email classifier	Rule-based and AI-powered email sorting workflows	n8n
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe_Creative_Suite-DA1F26?style=flat&logo=adobe&logoColor=white)
+
 🌱 Right now
 Working on AI training and evaluation projects
 Completing AI Fluency: Framework & Foundations (Anthropic Academy) and AI Fundamentals (IBM SkillsBuild)
 Building HR assessment tools with AI coding assistants
+
 🎓 Background
 HND, Federal University of Technology and Vocational Studies, Yaba (formerly Yaba College of Technology)
 AltSchool Africa, School of Software Engineering (2022 cohort)
